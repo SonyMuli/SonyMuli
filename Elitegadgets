@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ARCHSON AFRICA— Smartphones & More</title>
+  <meta name="description" content="ELITE GADGETS  — Buy the latest smartphones, accessories, and gadgets at affordable prices." />
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #0f172a;
+      --muted: #94a3b8;
+      --text: #e2e8f0;
+      --accent: #38bdf8;
+      --ring: rgba(56,189,248,.3);
+      --shadow: 0 10px 25px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial;
+      background: #0b1220;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0; z-index: 10; backdrop-filter: blur(8px);
+      background: rgba(11,18,32,.95); border-bottom: 1px solid rgba(148,163,184,.15);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.2px; font-size:20px; }
+    .logo { width: 32px; height: 32px; border-radius: 8px; display:grid; place-items:center; color:#0b1220;
+      background: linear-gradient(135deg, var(--accent), #60a5fa); font-weight:900; }
+    nav ul { display:flex; gap:20px; list-style:none; margin:0; padding:0; }
+    .nav a { color: var(--text); opacity: .9; }
+    .nav a:hover { opacity: 1; }
+
+    .hero { padding: 72px 0 48px; text-align:center; }
+    .hero h1 { font-size: clamp(28px, 6vw, 48px); margin: 0 0 16px; }
+    .hero p { color: var(--muted); font-size: 18px; margin: 0 0 24px; }
+    .btn { display:inline-block; padding:12px 20px; border-radius: 14px; font-weight:600; }
+    .btn.primary { background: linear-gradient(135deg, var(--accent), #60a5fa); color:#0b1220; }
+
+    .products { padding: 48px 0; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border:1px solid rgba(148,163,184,.15); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); text-align:center; }
+    .card img { max-width: 100%; border-radius: 12px; }
+    .card h3 { margin: 12px 0 8px; font-size: 18px; }
+    .card p { margin: 0 0 10px; color: var(--muted); }
+    .price { font-size: 18px; font-weight: 600; margin-bottom: 10px; }
+    .buy-btn { background: var(--accent); color:#0b1220; padding:10px 14px; border-radius:12px; display:inline-block; font-weight:600; }
+
+    footer { padding: 36px 0 56px; color: var(--muted); font-size: 14px; text-align:center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><div class="logo">SE</div> SmartHub Electronics</div>
+      <nav>
+        <ul>
+          <li><a href="#products">Smartphones</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Shop the Latest Smartphones</h1>
+        <p>Top brands, best deals, fast delivery — just like Jumia but with our own touch.</p>
+        <a href="#products" class="btn primary">Browse Phones</a>
+      </div>
+    </section>
+
+    <section id="products" class="products container">
+      <h2 style="text-align:center; margin-bottom:20px;">Featured Smartphones</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://via.placeholder.com/250x200?text=Samsung+Galaxy" alt="Samsung Galaxy">
+          <h3>Samsung Galaxy S23</h3>
+          <p>128GB, 8GB RAM</p>
+          <div class="price">KES 25,000</div>
+          <a href="#" class="buy-btn">Add to Cart</a>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/250x200?text=iPhone+14" alt="iPhone 14">
+          <h3>Apple iPhone 14</h3>
+          <p>256GB, 6GB RAM</p>
+          <div class="price">KES 135,000</div>
+          <a href="#" class="buy-btn">Add to Cart</a>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/250x200?text=Infinix+Note" alt="Infinix Note">
+          <h3>Infinix Note 30</h3>
+          <p>128GB, 8GB RAM</p>
+          <div class="price">KES 19,999</div>
+          <a href="#" class="buy-btn">Add to Cart</a>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/250x200?text=Tecno+Camon" alt="Tecno Camon">
+          <h3>Tecno Camon 20</h3>
+          <p>128GB, 8GB RAM</p>
+          <div class="price">KES 25,500</div>
+          <a href="#" class="buy-btn">Add to Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="products container">
+      <div class="card">
+        <h3>About Us</h3>
+        <p>Elite Gadgets is your one-stop online shop for smartphones and accessories. We deliver fast, offer the best prices, and ensure quality on every product.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="products container">
+      <div class="card">
+        <h3>Contact Us</h3>
+        <p>Email: support@elitegadgets.com<br> Phone: +254746 668 388</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Elite Gadgets. All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
